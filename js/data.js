@@ -5,8 +5,8 @@ window.BMS_GUIDE_DATA = {
       "label": "Use Cases hoàn thành (3 Iteration)"
     },
     {
-      "value": "1,086 / 1,086",
-      "label": "Test case PASS 100% (Report 5)"
+      "value": "1,086",
+      "label": "Test case PASS 100% (1,086/1,086 · Report 5)"
     },
     {
       "value": "400",
