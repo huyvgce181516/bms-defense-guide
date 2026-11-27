@@ -22,22 +22,22 @@
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --s-1: 4px;
-  --s-2: 8px;
-  --s-3: 12px;
-  --s-4: 16px;
-  --s-5: 20px;
-  --s-6: 24px;
-  --s-8: 32px;
-  --s-12: 48px;
-  --s-16: 64px;
+  --s-2: 6px;
+  --s-3: 10px;
+  --s-4: 14px;
+  --s-5: 16px;
+  --s-6: 20px;
+  --s-8: 24px;
+  --s-12: 32px;
+  --s-16: 44px;
 
   --r-xs: 4px;
-  --r-sm: 8px;
-  --r-md: 12px;
-  --r-lg: 16px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 12px;
   --r-pill: 9999px;
 
-  --topbar-h: 60px;
-  --sidebar-w: 248px;
-  --content-max: 1120px;
+  --topbar-h: 50px;
+  --sidebar-w: 216px;
+  --content-max: 960px;
 }

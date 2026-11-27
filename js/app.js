@@ -254,6 +254,36 @@
     });
   };
 
+  const renderTeamSummary = () => {
+    const tbody = document.getElementById('teamSummaryBody');
+    if (!tbody) return;
+    clear(tbody);
+    DATA.members.forEach((m, idx) => {
+      const tr = el('tr');
+      const tdName = el('td');
+      const btn = el('button', 'member-jump-btn');
+      btn.type = 'button';
+      btn.appendChild(el('strong', '', m.name));
+      btn.appendChild(el('span', 'mono muted-inline', ` · ${m.mssv}`));
+      btn.addEventListener('click', () => {
+        activeMemberIdx = idx;
+        renderMembers();
+      });
+      tdName.appendChild(btn);
+      tr.appendChild(tdName);
+
+      tr.appendChild(el('td', 'tabular', `${m.uniqueUcCount} UC · ${m.issueCount} issues (${m.reviewCount} review)`));
+
+      const tdGit = el('td', 'tabular');
+      tdGit.appendChild(el('strong', '', `${m.commits.total} commits`));
+      tdGit.appendChild(document.createTextNode(` (${m.commits.be} BE / ${m.commits.web} Web / ${m.commits.mobile} Mob)`));
+      tr.appendChild(tdGit);
+
+      tr.appendChild(el('td', '', m.raci));
+      tbody.appendChild(tr);
+    });
+  };
+
   let activeMemberIdx = 1;
   const renderMembers = () => {
     const tabs = document.getElementById('memberTabs');
@@ -308,10 +338,10 @@
 
     const right = el('div', 'member-stats');
     [
-      { v: cur.uniqueUcCount, l: 'Use Cases chính' },
+      { v: `${cur.commits.total}`, l: `Git Commits (${cur.commits.be}/${cur.commits.web}/${cur.commits.mobile})` },
+      { v: cur.uniqueUcCount, l: 'UC trên backlog' },
       { v: cur.issueCount, l: 'Backlog Issues' },
       { v: cur.reviewCount, l: 'Issues Review chéo' },
-      { v: `${cur.modules.Backend}/${cur.modules.Web}/${cur.modules.Mobile}`, l: 'BE / Web / Mobile' },
     ].forEach((st) => {
       const b = el('div');
       b.appendChild(el('div', 'member-stat-val tabular', st.v));
@@ -493,6 +523,7 @@
   renderStateChain('sampleStateChain', DATA.sampleStates);
   renderBranches();
   renderRoles();
+  renderTeamSummary();
   renderMembers();
   renderStandards();
   renderQas();

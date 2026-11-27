@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BMS SEP490_20 — Cẩm Nang Bảo Vệ Đồ Án Từ A–Z (Dữ Liệu Thật 100%)</title>
+  <title>BMS SEP490_20 · Cẩm Nang Bảo Vệ Đồ Án Từ A tới Z (Dữ Liệu Thật 100%)</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='11' font-weight='700' fill='%23ffffff'%3EBMS%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,7 @@
       <nav class="topbar-nav" aria-label="Điều hướng nhanh">
         <a class="topbar-link" href="#tong-quan">Tổng quan</a>
         <a class="topbar-link" href="#kien-truc">Kiến trúc</a>
-        <a class="topbar-link" href="#luong-chinh">Luồng đi A–Z</a>
+        <a class="topbar-link" href="#luong-chinh">Luồng đi A tới Z</a>
         <a class="topbar-link" href="#luong-nhanh">Nhánh &amp; Lỗi</a>
         <a class="topbar-link" href="#vai-tro">6 Vai trò</a>
         <a class="topbar-link" href="#thanh-vien">5 Thành viên</a>
@@ -53,7 +53,7 @@
       <div>
         <p class="sidebar-group-title">2. Hiểu luồng để demo mượt</p>
         <ul class="sidebar-list">
-          <li><a class="sidebar-link" href="#luong-chinh">Luồng chính 6 bước A–Z</a></li>
+          <li><a class="sidebar-link" href="#luong-chinh">Luồng chính 6 bước A tới Z</a></li>
           <li><a class="sidebar-link" href="#vong-doi">Vòng đời Lịch hẹn &amp; Mẫu máu</a></li>
           <li><a class="sidebar-link" href="#luong-nhanh">6 Luồng nhánh &amp; Chặn lỗi</a></li>
           <li><a class="sidebar-link" href="#vai-tro">6 Vai trò &amp; Ma trận quyền</a></li>
@@ -71,7 +71,7 @@
 
       <div class="sidebar-note">
         <strong>Nguyên tắc đọc cẩm nang này</strong>
-        Mọi con số, đường dẫn, nút bấm, mã luật và test case trong trang đều trích 100% từ source code thật (<code>bms-backend</code>, <code>bms-web-frontend</code>, <code>bms-mobile-app</code>), <code>docs.txt</code> và <code>Report 1–7</code>.
+        Mọi con số, đường dẫn, nút bấm, mã luật và test case trong trang đều trích 100% từ source code thật (<code>bms-backend</code>, <code>bms-web-frontend</code>, <code>bms-mobile-app</code>), <code>docs.txt</code> và <code>Report 1 tới 7</code>.
       </div>
     </aside>
 
@@ -79,12 +79,12 @@
       <div class="container">
         <section class="hero" id="tong-quan">
           <div class="eyebrow">SEP490_20 · ĐH FPT Cần Thơ · GVHD Phạm Tiến Phúc · 11/2026</div>
-          <h1>Đọc 15 phút hiểu sạch hệ thống BMS — lên hội đồng trả lời lưu loát.</h1>
+          <h1>Đọc 15 phút hiểu sạch hệ thống BMS, lên hội đồng trả lời lưu loát.</h1>
           <p class="hero-lead">
-            Nói dễ hiểu nhất: <strong>BMS (Blood Laboratory Management System)</strong> là phần mềm quản lý trọn vòng đời xét nghiệm máu cho <strong>một phòng khám xét nghiệm độc lập quy mô vừa &amp; nhỏ tại Việt Nam</strong>. Bệnh nhân tự đặt lịch, thanh toán QR, xem kết quả online — còn bên trong phòng khám, <strong>Lễ tân → Bác sĩ → Kỹ thuật viên Lab → Quản lý</strong> nối chuyền nhau trên cùng 1 hệ thống, không dùng giấy rời, không thất lạc ống máu, không trả nhầm kết quả.
+            Nói dễ hiểu nhất: <strong>BMS (Blood Laboratory Management System)</strong> là phần mềm quản lý trọn vòng đời xét nghiệm máu cho <strong>một phòng khám xét nghiệm độc lập quy mô vừa &amp; nhỏ tại Việt Nam</strong>. Bệnh nhân tự đặt lịch, thanh toán QR, xem kết quả online. Bên trong phòng khám, <strong>Lễ tân → Bác sĩ → Kỹ thuật viên Lab → Quản lý</strong> nối chuyền nhau trên cùng 1 hệ thống, không dùng giấy rời, không thất lạc ống máu, không trả nhầm kết quả.
           </p>
           <div class="hero-actions">
-            <a class="pill-btn pill-btn-solid" href="#luong-chinh">Đi từ đầu tới cuối luồng A–Z</a>
+            <a class="pill-btn pill-btn-solid" href="#luong-chinh">Đi từ đầu tới cuối luồng A tới Z</a>
             <a class="pill-btn pill-btn-ghost" href="#thanh-vien">Mở danh sách UC của từng đứa</a>
             <a class="pill-btn pill-btn-ghost" href="#hoi-dap">Ôn 20 câu hỏi dí của hội đồng</a>
           </div>
@@ -97,7 +97,7 @@
             <div class="section-kicker">01 · Kiến trúc &amp; Công nghệ thật trong code</div>
             <h2 class="section-title">Hệ thống chạy bằng gì? Nói đúng code thật, cấm nói nhầm sang bản cũ.</h2>
             <p class="section-desc">
-              Hội đồng rất hay hỏi kiến trúc rồi đối chiếu thẳng với source code. Nhớ kỹ 1 câu thôi: <strong>BMS dùng kiến trúc MVC 4 tầng (Layered Monolith) — KHÔNG dùng Microservices</strong> (không có Ocelot, Consul hay Kafka nội bộ).
+              Hội đồng rất hay hỏi kiến trúc rồi đối chiếu thẳng với source code. Nhớ kỹ 1 câu thôi: <strong>BMS dùng kiến trúc MVC 4 tầng (Layered Monolith), KHÔNG dùng Microservices</strong> (không có Ocelot, Consul hay Kafka nội bộ).
             </p>
           </div>
 
@@ -116,7 +116,7 @@
         <section class="section" id="so-sanh">
           <div class="section-head">
             <div class="section-kicker">02 · Định vị sản phẩm &amp; Giới hạn phạm vi (Report 1)</div>
-            <h2 class="section-title">Đừng "nổ" mình hơn bệnh viện lớn — nói đúng điểm mạnh và giới hạn là ghi điểm.</h2>
+            <h2 class="section-title">Đừng "nổ" mình hơn bệnh viện lớn, nói đúng điểm mạnh và giới hạn là ghi điểm.</h2>
             <p class="section-desc">
               Trong <code>Report 1</code>, nhóm đã khảo sát 4 hệ thống có thật (VNPT LIS, EHIS LIS, OpenELIS Global, Diag). Hội đồng hỏi "hệ thống mấy em khác gì Diag hay VNPT?" thì trả lời thẳng theo bảng này.
             </p>
@@ -155,7 +155,7 @@
         <section class="section" id="vong-doi">
           <div class="section-head">
             <div class="section-kicker">04 · Sơ đồ trạng thái bắt buộc thuộc (State Machine)</div>
-            <h2 class="section-title">Trạng thái Lịch hẹn &amp; Ống mẫu máu chỉ đi 1 chiều — cấm nhảy cóc, cấm quay lùi.</h2>
+            <h2 class="section-title">Trạng thái Lịch hẹn &amp; Ống mẫu máu chỉ đi 1 chiều: cấm nhảy cóc, cấm quay lùi.</h2>
             <p class="section-desc">
               Hội đồng rất thích hỏi: "Đang <code>Completed</code> rồi sửa lại thành <code>Pending</code> được không?" → Câu trả lời là <strong>KHÔNG</strong>, backend đã khóa bảng chuyển trạng thái hợp lệ trong <code>LabQueueService.cs</code> và <code>Appointment.cs</code>.
             </p>
@@ -172,18 +172,18 @@
 
           <div class="card-outlined">
             <div class="card-title">
-              <span>Vòng đời Ống mẫu máu (<code>SampleStatus</code> — Chuẩn ISO 15189)</span>
+              <span>Vòng đời Ống mẫu máu (<code>SampleStatus</code> · Chuẩn ISO 15189)</span>
               <span class="tag tag-blue">Sample.cs · LabQueueService.cs</span>
             </div>
             <div class="state-chain" id="sampleStateChain"></div>
-            <p class="card-body">Nhánh ngoại lệ được phép: <code>Rejected</code> (từ chối mẫu vỡ hồng cầu/đông cục/thiếu thể tích — trạng thái đóng cuối cùng) và <code>RerunRequested</code> (yêu cầu chạy lại khi lỗi kỹ thuật hoặc vi phạm nội kiểm Westgard, sau đó quay về <code>Testing</code> chạy kiểm chứng lần 2).</p>
+            <p class="card-body">Nhánh ngoại lệ được phép: <code>Rejected</code> (từ chối mẫu vỡ hồng cầu/đông cục/thiếu thể tích, trạng thái đóng cuối cùng) và <code>RerunRequested</code> (yêu cầu chạy lại khi lỗi kỹ thuật hoặc vi phạm nội kiểm Westgard, sau đó quay về <code>Testing</code> chạy kiểm chứng lần 2).</p>
           </div>
         </section>
 
         <section class="section" id="luong-nhanh">
           <div class="section-head">
             <div class="section-kicker">05 · 6 Luồng nhánh, ngoại lệ &amp; cơ chế tự vệ của hệ thống</div>
-            <h2 class="section-title">Đừng chỉ kể luồng đẹp — mấy luồng nhánh này mới làm hội đồng gật gù.</h2>
+            <h2 class="section-title">Đừng chỉ kể luồng đẹp, mấy luồng nhánh này mới làm hội đồng gật gù.</h2>
             <p class="section-desc">
               Trong phòng khám thật đâu phải lúc nào cũng êm xuôi: khách không đặt trước, trùng CCCD, máy lỗi QC, chỉ số nguy hiểm chết người, tủ lạnh mất điện... Hệ thống đều xử lý thật bằng code.
             </p>
@@ -197,7 +197,7 @@
             <div class="section-kicker">06 · 6 Vai trò &amp; Ma trận tách biệt quyền (RBAC)</div>
             <h2 class="section-title">Ai được làm gì và CẤM làm gì? (Kèm tài khoản demo thật)</h2>
             <p class="section-desc">
-              Hệ thống chốt đúng <strong>6 role chuẩn</strong> trong <code>RoleNames.cs</code> (1 Admin, 2 Doctor, 3 Lab, 4 Receptionist, 5 Patient, 6 Manager). Nguyên tắc sống còn là <strong>Separation of Duties (Tách biệt nhiệm vụ)</strong> — không 1 ai vừa tự làm vừa tự duyệt.
+              Hệ thống chốt đúng <strong>6 role chuẩn</strong> trong <code>RoleNames.cs</code> (1 Admin, 2 Doctor, 3 Lab, 4 Receptionist, 5 Patient, 6 Manager). Nguyên tắc sống còn là <strong>Separation of Duties (Tách biệt nhiệm vụ)</strong>: không 1 ai vừa tự làm vừa tự duyệt.
             </p>
           </div>
 
@@ -206,10 +206,31 @@
 
         <section class="section" id="thanh-vien">
           <div class="section-head">
-            <div class="section-kicker">07 · Tra cứu công việc của từng thành viên (Nguồn thật: docs.txt)</div>
-            <h2 class="section-title">Mỗi người trong nhóm làm bao nhiêu chức năng, màn hình nào, phải thuộc gì?</h2>
+            <div class="section-kicker">07 · Tra cứu công việc &amp; đóng góp thực tế 5 thành viên (docs.txt · Git · Report 2)</div>
+            <h2 class="section-title">Mỗi người làm bao nhiêu chức năng, bao nhiêu commit thật và gánh vai trò gì?</h2>
             <p class="section-desc">
-              Bấm tên mình bên dưới để xem đủ: <strong>MSSV · Số UC · Số Issue (BE/Web/Mobile) · Vai trò review chéo · Tóm tắt dễ hiểu mình gánh cụm nghiệp vụ nào · Bảng full từng UC có ô tìm kiếm</strong>.
+              Xem nhanh bảng đối chiếu cả 3 nguồn thật (Backlog <code>docs.txt</code>, lịch sử <code>git</code> trên 3 repo, và Ma trận RACI trong <code>Report 2</code> Bảng 7), sau đó bấm tên từng người để tra full từng UC.
+            </p>
+          </div>
+
+          <div class="table-wrap" style="margin-bottom: 14px;">
+            <table class="meta-table">
+              <thead>
+                <tr>
+                  <th>Thành viên (MSSV)</th>
+                  <th>Backlog (docs.txt)</th>
+                  <th>Git Commits thật (BE / Web / Mobile)</th>
+                  <th>Vai trò trọng tâm (Report 2 · Bảng 7 RACI)</th>
+                </tr>
+              </thead>
+              <tbody id="teamSummaryBody"></tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <div class="callout-title">Giải thích thẳng nếu hội đồng hỏi "Sao số lượng UC trên backlog không chia đều nhau?"</div>
+            <p>
+              Trên file backlog <code>docs.txt</code>, các module CRUD nhỏ (như Feedback tách thành 4 UC riêng <code>UC123..UC126</code>, Danh mục tách 4 UC) làm số đầu mã UC của Bảo (<code>33</code>) và Phát (<code>31</code>) cao hơn. Ngược lại, <code>16</code> UC của Võ Gia Huy toàn bộ là các luồng lõi xuyên vai trò phức tạp (<code>UC53</code> Chỉ định XN, <code>UC26/UC45</code> Hàng đợi atomic, <code>UC66/UC74/UC79</code> Lab Queue/Batch/Rerun, <code>UC84/UC87</code> Báo cáo &amp; PDF, <code>UC100</code> VietQR, <code>UC105</code> IoT, <code>UC111</code> Westgard, <code>UC122</code> Doanh thu), đồng thời theo <code>Report 2</code> (Bảng 7) Huy gánh chính <strong>UI/UX Design</strong> + <strong>Testing &amp; QA</strong> và dẫn đầu toàn nhóm với <strong>735 git commits</strong> trên cả 3 repo.
             </p>
           </div>
 
@@ -248,7 +269,7 @@
         <section class="section" id="quy-chuan">
           <div class="section-head">
             <div class="section-kicker">08 · Quy chuẩn Y tế, Pháp lý &amp; Bằng chứng Kiểm thử (Report 1 &amp; Report 5)</div>
-            <h2 class="section-title">Nói có sách, mách có chứng — trích thẳng từ Report &amp; Test Suite.</h2>
+            <h2 class="section-title">Nói có sách, mách có chứng: trích thẳng từ Report &amp; Test Suite.</h2>
             <p class="section-desc">
               Khi thầy cô hỏi "Chuẩn này áp dụng chỗ nào trong code chứ đừng copy lý thuyết?", mở đúng cột <strong>Áp dụng thực tế ở đâu trong BMS</strong> bên dưới mà trả lời.
             </p>
@@ -258,19 +279,19 @@
 
           <div class="card-outlined" style="margin-top: 20px;">
             <div class="card-title">
-              <span>Bằng chứng Kiểm thử thực tế (Report 5 — Chốt ngày 17/11/2026)</span>
+              <span>Bằng chứng Kiểm thử thực tế (Report 5 · Chốt ngày 17/11/2026)</span>
               <span class="tag tag-ok">1,086 / 1,086 PASS (100%)</span>
             </div>
-            <div class="kpi-band" style="border-top: none; padding-top: 12px; padding-bottom: 16px;" id="testKpiBand"></div>
-            <p class="card-body" style="margin-top: 12px;">
-              <strong>Lưu ý trung thực (Report 5 mục 6.4):</strong> Chiến dịch test xác minh 100% các test case đã tài liệu hóa trên môi trường kiểm thử nội bộ (MongoDB thật, HTTP local, React runner, Flutter test). Dự án <strong>chưa chạy UAT thực tế tại bệnh viện</strong> và <strong>chưa đo code line/branch coverage</strong> — nếu hội đồng hỏi thì thừa nhận thẳng như Report 5 đã ghi, tuyệt đối không bịa thêm!
+            <div class="kpi-band" style="border-top: none; padding-top: 10px; padding-bottom: 12px;" id="testKpiBand"></div>
+            <p class="card-body" style="margin-top: 10px;">
+              <strong>Lưu ý trung thực (Report 5 mục 6.4):</strong> Chiến dịch test xác minh 100% các test case đã tài liệu hóa trên môi trường kiểm thử nội bộ (MongoDB thật, HTTP local, React runner, Flutter test). Dự án <strong>chưa chạy UAT thực tế tại bệnh viện</strong> và <strong>chưa đo code line/branch coverage</strong>. Nếu hội đồng hỏi thì thừa nhận thẳng như Report 5 đã ghi, tuyệt đối không bịa thêm!
             </p>
           </div>
         </section>
 
         <section class="section" id="hoi-dap">
           <div class="section-head">
-            <div class="section-kicker">09 · Ngân hàng 20 câu hỏi xoáy — hỏi dí của Hội đồng</div>
+            <div class="section-kicker">09 · Ngân hàng 20 câu hỏi xoáy &amp; hỏi dí của Hội đồng</div>
             <h2 class="section-title">Đọc kỹ 20 câu này: bị hỏi móc cỡ nào cũng trả lời mượt và có dẫn chứng code.</h2>
             <p class="section-desc">
               Lọc theo chủ đề hoặc gõ từ khóa (VD: <em>MongoDB, trùng số, IDOR, Westgard, IoT, thanh toán, PDF, mobile</em>) để ôn cấp tốc.
@@ -299,7 +320,7 @@
   </div>
 
   <footer class="footer">
-    BMS Capstone Defense Playbook · Nhóm SEP490_20 (Nguyễn Tấn Phát, Võ Gia Huy, Hứa Khánh Duy, Phương Gia Lạc, Lâm Gia Bảo) · Dữ liệu xác thực 100% từ mã nguồn &amp; Report 1–7.
+    BMS Capstone Defense Playbook · Nhóm SEP490_20 (Nguyễn Tấn Phát, Võ Gia Huy, Hứa Khánh Duy, Phương Gia Lạc, Lâm Gia Bảo) · Dữ liệu xác thực 100% từ mã nguồn &amp; Report 1 tới 7.
   </footer>
 
   <script src="./js/data.js"></script>

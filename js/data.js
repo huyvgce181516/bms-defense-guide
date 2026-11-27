@@ -75,17 +75,17 @@ window.BMS_GUIDE_DATA = {
   },
   "stackCards": [
     {
-      "title": "Backend — .NET 10 (C#) Layered Monolith",
+      "title": "Backend, .NET 10 (C#) Layered Monolith",
       "tag": "Port 5000",
       "body": "Chạy 1 tiến trình API sạch gọn (KHÔNG dựng Microservices rườm rà), dùng Dependency Injection gọi thẳng giữa các tầng. Mật khẩu mã hóa BCrypt.Net-Next 4.2, xác thực JWT Bearer (HMAC-SHA256) + Google OAuth, có Swagger OpenAPI đầy đủ."
     },
     {
-      "title": "Web & Mobile — React 18 (Vite 5) + Flutter",
+      "title": "Web & Mobile, React 18 (Vite 5) + Flutter",
       "tag": "Port 3000 + App",
       "body": "Web phục vụ cả Bệnh nhân (Cổng Portal) lẫn 5 vai trò nhân viên (Admin, Manager, Doctor, Lab, Lễ tân). Mobile Flutter phục vụ bệnh nhân đặt lịch, quét QR check-in, nhận thông báo và tải phiếu kết quả mọi lúc."
     },
     {
-      "title": "Database & IoT — MongoDB + MQTT Bridge",
+      "title": "Database & IoT, MongoDB + MQTT Bridge",
       "tag": "55 Collections",
       "body": "MongoDB lưu cực mượt các phiếu kết quả có số lượng chỉ số biến thiên theo từng gói xét nghiệm + lịch sử mẫu lồng nhau. Cảm biến tủ bảo quản kết nối thật qua MQTT (broker.emqx.io) ghi log và bắn cảnh báo vượt ngưỡng."
     }
@@ -94,7 +94,7 @@ window.BMS_GUIDE_DATA = {
     {
       "name": "VNPT LIS (vnlis.vn)",
       "strong": "Mạnh về tích hợp quy mô bệnh viện lớn, kết nối thẳng máy xét nghiệm (HIS/LIS) và hạ tầng y tế quốc gia.",
-      "limit": "Cồng kềnh, chi phí & đội ngũ triển khai cao — quá sức với phòng khám xét nghiệm nhỏ độc lập.",
+      "limit": "Cồng kềnh, chi phí & đội ngũ triển khai cao, quá sức với phòng khám xét nghiệm nhỏ độc lập.",
       "bms": "BMS học quy chuẩn luồng chỉ định & trả kết quả, nhưng đóng gói gọn nhẹ cho 1 phòng khám độc lập."
     },
     {
@@ -118,7 +118,7 @@ window.BMS_GUIDE_DATA = {
   ],
   "scopeCards": [
     {
-      "title": "BMS LÀM ĐƯỢC GÌ? (Trong phạm vi — In Scope)",
+      "title": "BMS LÀM ĐƯỢC GÌ? (Trong phạm vi, In Scope)",
       "tag": "Đủ & Thật 100%",
       "tagClass": "tag-ok",
       "items": [
@@ -130,14 +130,14 @@ window.BMS_GUIDE_DATA = {
       ]
     },
     {
-      "title": "BMS KHÔNG LÀM GÌ? (Giới hạn trung thực — Out of Scope)",
+      "title": "BMS KHÔNG LÀM GÌ? (Giới hạn trung thực, Out of Scope)",
       "tag": "Bắt buộc nhớ để không nói hớ",
       "tagClass": "tag-warn",
       "items": [
-        "KHÔNG kết nối vật lý trực tiếp máy xét nghiệm (ASTM/HL7) — KTV nhập kết quả đo thủ công có kiểm tra dải tham chiếu.",
+        "KHÔNG kết nối vật lý trực tiếp máy xét nghiệm (ASTM/HL7), KTV nhập kết quả đo thủ công có kiểm tra dải tham chiếu.",
         "KHÔNG tự động chẩn đoán bệnh, kê đơn thuốc hay thay thế quyết định chuyên môn của Bác sĩ.",
-        "KHÔNG phải hệ thống Bệnh án điện tử (EMR) đã được Bộ Y tế cấp chứng nhận — chỉ tham khảo Thông tư 13/2025/TT-BYT để thiết kế.",
-        "KHÔNG tích hợp cổng giám định BHYT quốc gia thật — tính toán miễn giảm nhóm BHYT dựa trên cấu hình nội bộ phòng khám.",
+        "KHÔNG phải hệ thống Bệnh án điện tử (EMR) đã được Bộ Y tế cấp chứng nhận, chỉ tham khảo Thông tư 13/2025/TT-BYT để thiết kế.",
+        "KHÔNG tích hợp cổng giám định BHYT quốc gia thật, tính toán miễn giảm nhóm BHYT dựa trên cấu hình nội bộ phòng khám.",
         "Chưa thực hiện UAT thực tế tại phòng khám thật (mới chạy 1,086 test case trên môi trường kiểm thử nội bộ)."
       ]
     }
@@ -280,7 +280,7 @@ window.BMS_GUIDE_DATA = {
       "tech": [
         "API: PUT /TestOrder/TestResult/{id}/approve · GET /api/tracking/{code} · GET /api/reports/{orderId}/export-pdf",
         "DB Collections: test_results (status=Approved), test_verifications, test_result_notifications, audit_logs",
-        "Quy luật chống lỗi: Chặn IDOR bằng MayAccessPatientAsync — bệnh nhân A gọi API mã đơn bệnh nhân B bị chặn 403/404 ngay lập tức."
+        "Quy luật chống lỗi: Chặn IDOR bằng MayAccessPatientAsync, bệnh nhân A gọi API mã đơn bệnh nhân B bị chặn 403/404 ngay lập tức."
       ]
     }
   ],
@@ -344,7 +344,7 @@ window.BMS_GUIDE_DATA = {
       "title": "Nhánh 2: Điều phối gọi số ưu tiên & Chống cấp trùng khi đông khách",
       "tag": "UC45 · Concurrency 60x",
       "tagClass": "tag-blue",
-      "when": "Khi có ca cấp cứu (STAT), ca ưu tiên (người già/thai phụ - Urgent) và khách thường (Routine) cùng đợi.",
+      "when": "Khi có ca cấp cứu (STAT), ca ưu tiên (người già/thai phụ, Urgent) và khách thường (Routine) cùng đợi.",
       "how": "Trong QueueOrdering.cs: STAT luôn được gọi đầu tiên; sau đó hệ thống xen kẽ đúng tỷ lệ 1:1 giữa Urgent và Routine (trong cùng nhóm ai đến trước gọi trước). Cấp số dùng atomic counter + unique index ux_queue_date_ticket, đã viết bài test bắn 60 request đồng thời ra đúng 60 số riêng biệt từ Q-001..Q-060, chạm Q-999 trả 409 chứ không bao giờ vỡ sang Q-1000."
     },
     {
@@ -356,7 +356,7 @@ window.BMS_GUIDE_DATA = {
     },
     {
       "title": "Nhánh 4: Khóa máy xét nghiệm khi vi phạm Nội kiểm Westgard 1:3s",
-      "tag": "UC111–118 · Westgard IQC",
+      "tag": "UC111 tới 118 · Westgard IQC",
       "tagClass": "tag-danger",
       "when": "Đầu ca chạy mẫu nội kiểm IQC mà kết quả văng ra ngoài 3 độ lệch chuẩn (quy tắc từ chối 1:3s).",
       "how": "Hệ thống dựng cờ cảnh báo QC trên biểu đồ Levey-Jennings. Trong SamplesController.cs, khi KTV cố bấm chuyển mẫu sang chạy phân tích trên thiết bị đang bị cờ Westgard 1:3s -> backend CHẶN CỨNG không cho chạy cho tới khi Quản lý Lab (Manager) kiểm tra khắc phục và mở khóa QC."
@@ -370,9 +370,9 @@ window.BMS_GUIDE_DATA = {
     },
     {
       "title": "Nhánh 6: Giám sát nhiệt độ tủ lạnh bảo quản mẫu máu qua IoT MQTT",
-      "tag": "UC103–107 · EMQX MQTT",
+      "tag": "UC103 tới 107 · EMQX MQTT",
       "tagClass": "tag-ok",
-      "when": "Tủ bảo quản mẫu máu (chuẩn 2–8°C) bị mở cửa lâu, mất điện làm nhiệt độ tăng hoặc cảm biến mất tín hiệu.",
+      "when": "Tủ bảo quản mẫu máu (chuẩn 2 tới 8°C) bị mở cửa lâu, mất điện làm nhiệt độ tăng hoặc cảm biến mất tín hiệu.",
       "how": "IotMqttBridgeHostedService chạy ngầm trên backend kết nối broker.emqx.io nhận dữ liệu nhiệt độ/độ ẩm thật, lưu vào iot_temperature_logs và đối chiếu ngưỡng do Manager/Admin cấu hình (UC105). Vượt ngưỡng hoặc mất kết nối -> ghi nhận sự cố iot_connection_outages và hiện cảnh báo gọn góc màn hình cho Lab/Manager xử lý mà không che mất nút thao tác."
     }
   ],
@@ -396,7 +396,7 @@ window.BMS_GUIDE_DATA = {
       "name": "Kỹ Thuật Viên Lab",
       "account": "tech_quochung / Admin@123",
       "can": "Xem hàng đợi mẫu, ghi nhận lấy máu, in barcode, gom đợt lấy mẫu, tiếp nhận ống mẫu (4 tiêu chí), đánh giá mẫu, chạy phân tích, nhập kết quả kỹ thuật, yêu cầu chạy lại, ghi chú mẫu, chạy nội kiểm QC.",
-      "cannot": "KHÔNG được tự phát hành (publish) kết quả trực tiếp cho bệnh nhân — bắt buộc qua Bác sĩ ký duyệt."
+      "cannot": "KHÔNG được tự phát hành (publish) kết quả trực tiếp cho bệnh nhân, bắt buộc qua Bác sĩ ký duyệt."
     },
     {
       "id": "Role 4 · Receptionist",
@@ -410,7 +410,7 @@ window.BMS_GUIDE_DATA = {
       "name": "Bệnh Nhân",
       "account": "patient_tranvanan / Admin@123",
       "can": "Xem danh mục gói xét nghiệm, tự đặt lịch theo bác sĩ trực thật, thanh toán SePay VietQR, theo dõi tiến trình mẫu 6 bước, xem lịch sử xét nghiệm, tải phiếu kết quả PDF sau khi đã duyệt, gửi góp ý đánh giá.",
-      "cannot": "CHỈ ĐƯỢC XEM DỮ LIỆU CỦA CHÍNH MÌNH — mọi API đều check MayAccessPatientAsync chống xem trộm (IDOR)."
+      "cannot": "CHỈ ĐƯỢC XEM DỮ LIỆU CỦA CHÍNH MÌNH, mọi API đều check MayAccessPatientAsync chống xem trộm (IDOR)."
     },
     {
       "id": "Role 6 · Manager",
@@ -438,7 +438,7 @@ window.BMS_GUIDE_DATA = {
       "pitch": "Phát là Leader, nắm khung phân quyền RBAC (Role), danh mục chỉ số xét nghiệm, bệnh án EMR, tiếp nhận bệnh nhân tại quầy, tính viện phí BHYT, quản lý lô chạy máy (Batch), cảnh báo vượt ngưỡng IoT, thống kê hiệu suất TAT và hệ thống theo dõi tiến trình 6 bước cho bệnh nhân.",
       "mustKnow": [
         "Giải thích tổng thể bài toán, phân công 5 người qua 3 Iteration và kiểm soát chất lượng chung (review 74 issues).",
-        "Luồng Tiếp nhận bệnh nhân (UC46) + Tính phí/BHYT (UC85) + Theo dõi tiến trình 6 bước (UC80) — người phụ trách lấy 100% tên thật từ DB.",
+        "Luồng Tiếp nhận bệnh nhân (UC46) + Tính phí/BHYT (UC85) + Theo dõi tiến trình 6 bước (UC80), người phụ trách lấy 100% tên thật từ DB.",
         "Quản lý Lô chạy máy (Batch A1/A2 dành cho IQC), hệ thống tạo/sửa QC Westgard (UC112-114), cảnh báo vi phạm ngưỡng IoT (UC106) và thống kê TAT (UC101)."
       ],
       "demoRoutes": [
@@ -807,7 +807,7 @@ window.BMS_GUIDE_DATA = {
         {
           "uc": "UC101",
           "title": "View TAT Statistics",
-          "vi": "Quản lý/Admin xem thống kê thời gian trả kết quả (Turnaround Time - TAT) để đo hiệu suất phòng Lab.",
+          "vi": "Quản lý/Admin xem thống kê thời gian trả kết quả (Turnaround Time, TAT) để đo hiệu suất phòng Lab.",
           "iteration": "Iteration 3",
           "platforms": [
             "Backend",
@@ -902,7 +902,14 @@ window.BMS_GUIDE_DATA = {
             "I3-095"
           ]
         }
-      ]
+      ],
+      "commits": {
+        "total": 383,
+        "be": 157,
+        "web": 202,
+        "mobile": 24
+      },
+      "raci": "Leader (D/R): Lập kế hoạch, Phân tích yêu cầu, Kiến trúc, DB/ERD, Testing & QA, BE/Web/Mobile (D/R)."
     },
     {
       "name": "Võ Gia Huy",
@@ -1134,7 +1141,7 @@ window.BMS_GUIDE_DATA = {
         {
           "uc": "UC105",
           "title": "Configure Thresholds",
-          "vi": "Cấu hình ngưỡng nhiệt độ/độ ẩm an toàn (VD: tủ lạnh máu 2–8°C) cho từng thiết bị IoT.",
+          "vi": "Cấu hình ngưỡng nhiệt độ/độ ẩm an toàn (VD: tủ lạnh máu 2 tới 8°C) cho từng thiết bị IoT.",
           "iteration": "Iteration 3",
           "platforms": [
             "Backend",
@@ -1173,7 +1180,14 @@ window.BMS_GUIDE_DATA = {
             "I3-092"
           ]
         }
-      ]
+      ],
+      "commits": {
+        "total": 735,
+        "be": 183,
+        "web": 521,
+        "mobile": 31
+      },
+      "raci": "UI/UX Design chính (D), Testing & QA chính (D), Luồng lõi BE/Web/Mobile (D/R), IoT & Demo (D)."
     },
     {
       "name": "Hứa Khánh Duy",
@@ -1537,7 +1551,14 @@ window.BMS_GUIDE_DATA = {
             "I3-086"
           ]
         }
-      ]
+      ],
+      "commits": {
+        "total": 367,
+        "be": 176,
+        "web": 164,
+        "mobile": 27
+      },
+      "raci": "Phân tích yêu cầu & Use Case (D), BE/Web/Mobile (D/R), IoT (D), Review kiến trúc & luồng (R)."
     },
     {
       "name": "Phương Gia Lạc",
@@ -1943,7 +1964,14 @@ window.BMS_GUIDE_DATA = {
             "I3-089"
           ]
         }
-      ]
+      ],
+      "commits": {
+        "total": 176,
+        "be": 81,
+        "web": 76,
+        "mobile": 19
+      },
+      "raci": "Thiết kế Workflow chính (D), BE/Web/Mobile (D/R), IoT (D), Review yêu cầu, kiến trúc & DB (R)."
     },
     {
       "name": "Lâm Gia Bảo",
@@ -1961,7 +1989,7 @@ window.BMS_GUIDE_DATA = {
       },
       "pitch": "Bảo nắm nhóm quản trị, phê duyệt cuối & an toàn dữ liệu: Xác thực OTP, Cập nhật hồ sơ, Quản lý tài khoản nhân viên & gói XN & phòng Lab, Quản lý lịch hẹn + Quét QR Check-in, Đánh giá chất lượng mẫu (Validate Sample), Bác sĩ phê duyệt kết quả xét nghiệm cuối cùng, Sinh biên lai thanh toán, Nhật ký kiểm toán Audit Log, Nhật ký nhiệt độ IoT, Cờ vi phạm Westgard, Phản hồi/đánh giá của bệnh nhân và Sao lưu/Khôi phục MongoDB.",
       "mustKnow": [
-        "Chốt chặn quan trọng nhất của bệnh viện — Phê duyệt kết quả (UC81): KTV nhập xong mới chỉ ở trạng thái chờ duyệt; chỉ khi Bác sĩ thẩm định lâm sàng & ký duyệt (Approved) thì bệnh nhân mới nhìn thấy KQ.",
+        "Chốt chặn quan trọng nhất của bệnh viện, Phê duyệt kết quả (UC81): KTV nhập xong mới chỉ ở trạng thái chờ duyệt; chỉ khi Bác sĩ thẩm định lâm sàng & ký duyệt (Approved) thì bệnh nhân mới nhìn thấy KQ.",
         "Quét QR Check-in (UC47) & Đánh giá chất lượng mẫu tiền phân tích (UC76: loại mẫu vỡ hồng cầu, đông cục, đục lipid).",
         "Audit Log (UC102) ghi vết mọi hành động từ JWT thật, Feedback bệnh nhân có cơ chế ẩn danh + Admin muốn ẩn phải có sự đồng ý của bệnh nhân (UC124-126), và Backup/Restore dữ liệu (UC127)."
       ],
@@ -2272,7 +2300,7 @@ window.BMS_GUIDE_DATA = {
         {
           "uc": "UC81",
           "title": "Approve Test Results",
-          "vi": "Bác sĩ thẩm định lâm sàng, nhập kết luận + mã ICD-10 và ký số duyệt kết quả — lúc này bệnh nhân mới xem được KQ.",
+          "vi": "Bác sĩ thẩm định lâm sàng, nhập kết luận + mã ICD-10 và ký số duyệt kết quả, lúc này bệnh nhân mới xem được KQ.",
           "iteration": "Iteration 3",
           "platforms": [
             "Backend",
@@ -2454,7 +2482,14 @@ window.BMS_GUIDE_DATA = {
             "I3-098"
           ]
         }
-      ]
+      ],
+      "commits": {
+        "total": 141,
+        "be": 58,
+        "web": 70,
+        "mobile": 13
+      },
+      "raci": "Thiết kế Kiến trúc (D), Review DB/ERD (R), BE/Web/Mobile (D/R), IoT & Deployment (D)."
     }
   ],
   "standards": [
@@ -2574,7 +2609,7 @@ window.BMS_GUIDE_DATA = {
       "q": "7. Bệnh nhân đặt lịch hôm nay lúc 10h30 thì có đặt nhầm được khung giờ 08h00 đã trôi qua không? Bác sĩ hiển thị lúc đặt lịch lấy từ đâu?",
       "a": [
         "Không đặt được giờ quá khứ. Cả backend (AppointmentService.cs) lẫn frontend (BookAppointmentPage.jsx) đều tính theo giờ địa phương Việt Nam (UTC+7), tự động vô hiệu hóa toàn bộ khung giờ đã qua trong ngày hôm nay.",
-        "Danh sách Bác sĩ hiển thị ở từng ca (Sáng/Chiều) được truy vấn 100% từ bảng lịch phân công ca trực thật (doctor_shifts) do Quản lý xếp — không hề hardcode tên bác sĩ."
+        "Danh sách Bác sĩ hiển thị ở từng ca (Sáng/Chiều) được truy vấn 100% từ bảng lịch phân công ca trực thật (doctor_shifts) do Quản lý xếp, không hề hardcode tên bác sĩ."
       ],
       "proof": "Bằng chứng: AppointmentService.cs (BookAsync & GetAvailableSlotsAsync) + BookAppointmentPage.jsx."
     },
@@ -2601,7 +2636,7 @@ window.BMS_GUIDE_DATA = {
       "q": "10. KTV Lab thao tác nhầm, muốn bấm lùi trạng thái ống mẫu từ Đã hoàn thành về Chờ lấy mẫu có được không?",
       "a": [
         "KHÔNG. Vòng đời mẫu máu được kiểm soát bằng State Machine 1 chiều trong LabQueueService.cs: PendingCollection -> Collected -> InTransit -> Received -> Processing/Testing -> Completed.",
-        "Các trạng thái cuối (Completed, Rejected) bị khóa không cho quay ngược. Nếu phát hiện lỗi kỹ thuật cần chạy lại, KTV phải đi đúng luồng Yêu cầu chạy lại (UC79 - RerunRequested) có ghi rõ lý do y khoa và lưu vết Audit Log."
+        "Các trạng thái cuối (Completed, Rejected) bị khóa không cho quay ngược. Nếu phát hiện lỗi kỹ thuật cần chạy lại, KTV phải đi đúng luồng Yêu cầu chạy lại (UC79, RerunRequested) có ghi rõ lý do y khoa và lưu vết Audit Log."
       ],
       "proof": "Bằng chứng: AllowedTransitions trong LabQueueService.cs + Sample.cs."
     },
@@ -2621,7 +2656,7 @@ window.BMS_GUIDE_DATA = {
         "Westgard Multi-Rules là bộ quy tắc thống kê kiểm soát chất lượng nội kiểm (IQC) của phòng xét nghiệm (như 1:3s, 2:2s, R:4s, 4:1s) để phát hiện máy xét nghiệm đang bị sai số hệ thống hoặc sai số ngẫu nhiên.",
         "Trong BMS không chỉ vẽ biểu đồ Levey-Jennings mà còn áp dụng CHỐT CHẶN THẬT ở backend: nếu thiết bị đang có cờ vi phạm từ chối Westgard 1:3s chưa được xử lý, SamplesController sẽ chặn cứng không cho KTV chuyển mẫu bệnh nhân vào chạy máy cho đến khi Manager xử lý & mở khóa."
       ],
-      "proof": "Bằng chứng: SamplesController.cs (dòng 295–315), QualityControlController.cs, QcService.cs."
+      "proof": "Bằng chứng: SamplesController.cs (dòng 295 tới 315), QualityControlController.cs, QcService.cs."
     },
     {
       "topic": "Phòng Lab & Y khoa",
