@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Võ Gia Huy (CE181516) · Cẩm Nang Giải Phẫu 16 Use Cases &amp; Code Từ A tới Z</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='11' font-weight='700' fill='%23ffffff'%3EVGH%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#tong-quan">
+        <span class="brand-mark">VGH</span>
+        <span>Võ Gia Huy <span class="brand-sub">· CE181516 · 16 UC Master</span></span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Điều hướng nhanh">
+        <a class="topbar-link" href="#tong-quan">Tổng quan</a>
+        <a class="topbar-link" href="#cong-thuc-5-tang">Công thức 5 tầng</a>
+        <a class="topbar-link" href="#5-cum-uc">5 Cụm nghiệp vụ</a>
+        <a class="topbar-link" href="#giai-phau-16-uc">Giải phẫu 16 UC</a>
+        <a class="topbar-link" href="#bang-bo-tui">Bảng bỏ túi</a>
+        <a class="topbar-link" href="#50-review">50 Issues Review</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a class="pill-btn pill-btn-ghost pill-btn-sm" href="./team.html">Bản toàn nhóm 5 người</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở mục lục" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Mục lục chi tiết">
+      <div>
+        <p class="sidebar-group-title">1. Nền tảng cốt lõi</p>
+        <ul class="sidebar-list">
+          <li><a class="sidebar-link" href="#tong-quan">Vị trí của Võ Gia Huy</a></li>
+          <li><a class="sidebar-link" href="#cong-thuc-5-tang">1 cú bấm nút đi qua 5 tầng</a></li>
+          <li><a class="sidebar-link" href="#5-cum-uc">Bản đồ 5 cụm (16 UC)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="sidebar-group-title">2. Giải phẫu 16 Use Cases</p>
+        <ul class="sidebar-list">
+          <li><a class="sidebar-link" href="#card-UC02">UC02 · Đăng ký tài khoản</a></li>
+          <li><a class="sidebar-link" href="#card-UC07">UC07 · Đổi mật khẩu</a></li>
+          <li><a class="sidebar-link" href="#card-UC12">UC12 · Role Dashboard</a></li>
+          <li><a class="sidebar-link" href="#card-UC26">UC26 · Hàng đợi Phòng Lab</a></li>
+          <li><a class="sidebar-link" href="#card-UC38">UC38 · Thông báo lịch hẹn</a></li>
+          <li><a class="sidebar-link" href="#card-UC45">UC45 · Cấp số Q-001 &amp; Gọi số</a></li>
+          <li><a class="sidebar-link" href="#card-UC53">UC53 · Bác sĩ chỉ định &amp; Tách ống</a></li>
+          <li><a class="sidebar-link" href="#card-UC66">UC66 · Gom đợt lấy mẫu</a></li>
+          <li><a class="sidebar-link" href="#card-UC74">UC74 · Sinh phiếu báo cáo KQ</a></li>
+          <li><a class="sidebar-link" href="#card-UC79">UC79 · Yêu cầu chạy lại mẫu</a></li>
+          <li><a class="sidebar-link" href="#card-UC84">UC84 · Ghi chú kỹ thuật mẫu</a></li>
+          <li><a class="sidebar-link" href="#card-UC87">UC87 · Thanh toán &amp; SePay QR</a></li>
+          <li><a class="sidebar-link" href="#card-UC100">UC100 · Xuất PDF kết quả A4</a></li>
+          <li><a class="sidebar-link" href="#card-UC105">UC105 · Cấu hình ngưỡng IoT</a></li>
+          <li><a class="sidebar-link" href="#card-UC111">UC111 · Nội kiểm QC Westgard</a></li>
+          <li><a class="sidebar-link" href="#card-UC122">UC122 · Báo cáo doanh thu</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="sidebar-group-title">3. Tra nhanh khi lên bục</p>
+        <ul class="sidebar-list">
+          <li><a class="sidebar-link" href="#bang-bo-tui">Bảng tóm tắt bỏ túi 16 UC</a></li>
+          <li><a class="sidebar-link" href="#50-review">23 UC (50 Issues) bạn Review</a></li>
+          <li><a class="sidebar-link" href="./team.html">Chuyển sang bản Cả nhóm 5 người</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="container">
+        <section class="hero" id="tong-quan">
+          <div class="eyebrow">CẨM NANG BÁO CÁO CÁ NHÂN · VÕ GIA HUY · CE181516 · SEP490_20</div>
+          <h1>Đọc hiểu 100% 16 chức năng của Võ Gia Huy: từ nút bấm, file code đến thuật toán và tiêu chuẩn.</h1>
+          <p class="hero-lead">
+            Trang này viết riêng để bạn nằm lướt đọc trên điện thoại hoặc máy tính từ con số 0. Không lý thuyết sáo rỗng: mỗi chức năng của bạn đều chỉ rõ <strong>ngoài đời dùng làm gì · bấm nút nào · chạy vào file code nào · hàm C# nào xử lý · lưu bảng MongoDB nào · áp dụng tiêu chuẩn y tế gì · hội đồng hỏi xoáy thì trả lời sao</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="pill-btn pill-btn-solid" href="#giai-phau-16-uc">Đọc giải phẫu 16 UC ngay</a>
+            <a class="pill-btn pill-btn-ghost" href="#cong-thuc-5-tang">Hiểu công thức 5 tầng code</a>
+            <a class="pill-btn pill-btn-ghost" href="#bang-bo-tui">Bảng tra nhanh khi đứng báo cáo</a>
+            <a class="pill-btn pill-btn-ghost" href="./team.html">Mở trang Cả nhóm 5 người</a>
+          </div>
+
+          <div class="kpi-band" id="kpiBand"></div>
+        </section>
+
+        <section class="section" id="cong-thuc-5-tang">
+          <div class="section-head">
+            <div class="section-kicker">01 · Công thức chung cho người mới bắt đầu</div>
+            <h2 class="section-title">Một cú bấm nút trên màn hình chạy qua 5 tầng code của bạn như thế nào?</h2>
+            <p class="section-desc">
+              Bạn không cần học thuộc hàng chục ngàn dòng code. Mọi chức năng trong 16 UC của bạn đều đi theo đúng <strong>1 đường ống 5 tầng cố định</strong> bên dưới. Khi thầy cô hỏi <em>"Em giải thích luồng code của chức năng X đi"</em>, bạn cứ đọc tuần tự từ Tầng 1 xuống Tầng 5 là chuẩn chỉnh 100%.
+            </p>
+          </div>
+
+          <div class="grid-2" id="arch5Steps"></div>
+        </section>
+
+        <section class="section" id="5-cum-uc">
+          <div class="section-head">
+            <div class="section-kicker">02 · Cách nhớ toàn bộ phần việc của bạn trong 1 phút</div>
+            <h2 class="section-title">Đừng nhớ rời rạc 16 mã UC: hãy gom thành 5 Cụm Nghiệp Vụ nối đuôi nhau.</h2>
+            <p class="section-desc">
+              Trong file <code>backlog.txt</code>, 16 Use Cases (38 Issues) của Võ Gia Huy tạo thành trục xương sống nối liền mạch từ lúc bệnh nhân mở tài khoản cho tới lúc xuất tờ phiếu PDF kết quả và báo cáo doanh thu. Bấm vào bất kỳ mã UC nào để nhảy thẳng tới phần mổ xẻ code của UC đó.
+            </p>
+          </div>
+
+          <div class="grid-2" id="clustersGrid"></div>
+        </section>
+
+        <section class="section" id="giai-phau-16-uc">
+          <div class="section-head">
+            <div class="section-kicker">03 · Giải phẫu chi tiết từng chức năng (16 Use Cases · 38 Issues)</div>
+            <h2 class="section-title">Mổ xẻ 100% 16 Use Cases của Võ Gia Huy: Nút bấm · File code · Đoạn code thật · Tiêu chuẩn · Hỏi đáp.</h2>
+            <p class="section-desc">
+              Bạn có thể lọc theo từng cụm hoặc gõ từ khóa bất kỳ (ví dụ: <em>UC53, tách ống, cấp số, VietQR, PDF, Westgard, IoT, BCrypt, doanh thu</em>) để đọc ngay chức năng đang cần ôn.
+            </p>
+          </div>
+
+          <div class="tab-bar" id="clusterFilterBar"></div>
+
+          <div class="toolbar">
+            <div class="search-box">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="ucSearchInput" class="search-input" placeholder="Tìm nhanh UC, tên file, tên hàm, tiêu chuẩn (VD: UC45, TubeRules, SePay, Westgard...)" />
+            </div>
+          </div>
+
+          <div class="quick-pill-bar" id="ucQuickPills"></div>
+
+          <div class="uc-list" id="ucDeepDiveList"></div>
+        </section>
+
+        <section class="section" id="bang-bo-tui">
+          <div class="section-head">
+            <div class="section-kicker">04 · Bảng phao bỏ túi khi đứng trên bục bảo vệ</div>
+            <h2 class="section-title">Nhìn 1 bảng thấy trọn 16 UC: Ai dùng · Đường dẫn Web · File Code chính.</h2>
+            <p class="section-desc">
+              Bấm vào mã UC ở cột đầu tiên để nhảy ngược lên phần giải thích chi tiết của UC đó.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="meta-table">
+              <thead>
+                <tr>
+                  <th style="width: 80px;">Mã UC</th>
+                  <th>Tên chức năng</th>
+                  <th>Vai trò dùng</th>
+                  <th>Màn hình Web / Mobile</th>
+                  <th>Các file code chính</th>
+                </tr>
+              </thead>
+              <tbody id="pocketTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section" id="50-review">
+          <div class="section-head">
+            <div class="section-kicker">05 · Phần việc kiểm duyệt chéo (Reviewer cho 50 Issues · 23 Use Cases)</div>
+            <h2 class="section-title">Ngoài 16 UC tự code, bạn còn đứng tên Reviewer cho 23 UC của Hứa Khánh Duy.</h2>
+            <p class="section-desc">
+              Trong <code>backlog.txt</code>, cột <strong>Reviewer</strong> ghi tên <strong>Võ Gia Huy</strong> ở 50 dòng (23 Use Cases). Nếu hội đồng hỏi <em>"Em làm Reviewer cho bạn Duy là em kiểm tra những phần nào?"</em>, bạn trả lời đúng theo bảng này.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="meta-table">
+              <thead>
+                <tr>
+                  <th style="width: 110px;">Mã UC</th>
+                  <th>Chức năng bạn đã Review &amp; Kiểm thử chéo</th>
+                  <th style="width: 140px;">Người code</th>
+                  <th style="width: 105px;">Iteration</th>
+                  <th style="width: 210px;">Mã Issue</th>
+                </tr>
+              </thead>
+              <tbody id="reviewedBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    Cẩm Nang Bảo Vệ Đồ Án Cá Nhân · Võ Gia Huy (CE181516) · Nhóm SEP490_20 · Dữ liệu &amp; File Code trích xuất thực tế 100% từ 3 repo bms-backend, bms-web-frontend, bms-mobile-app và backlog.txt.
+  </footer>
+
+  <script src="./js/huy-data.js"></script>
+  <script src="./js/huy-app.js"></script>
+</body>
+</html>
